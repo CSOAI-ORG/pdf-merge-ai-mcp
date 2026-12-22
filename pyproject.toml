@@ -3,7 +3,7 @@ requires = ["hatchling"]
 build-backend = "hatchling.build"
 [project]
 name = "pdf-merge-ai-mcp"
-version = "1.0.7"
+version = "1.0.8"
 readme = "README.md"
 description = "Pdf Merge Ai Mcp: merge info (Plan a PDF merge operation. Provide file descriptions as JSO); split info (Plan a PDF split operation. Split spec examples: 'every 5' (); get metadata (Extract or generate PDF metadata. Provide either base64-enco); validate pdf (Validate PDF structure from base64-encoded header bytes. Che). pip install pdf-merge-ai-mcp."
 license = {file = "LICENSE"}
@@ -25,4 +25,5 @@ packages = ["."]
 only-include = ["server.py", "auth_middleware.py"]
 
 [project.scripts]
+pdf-merge-ai-mcp = "server:main"
 pdf_merge_ai_mcp = "server:main"
