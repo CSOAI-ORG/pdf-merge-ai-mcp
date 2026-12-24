@@ -3,7 +3,7 @@
 PDF analysis, merge planning, split planning, and metadata extraction. — MEOK AI Labs."""
 
 import sys, os
-from auth_middleware import check_access
+from .auth_middleware import check_access
 
 import json, hashlib, re
 from datetime import datetime, timezone
